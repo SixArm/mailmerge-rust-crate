@@ -2,6 +2,7 @@
 name = "mailmerge"
 version = "0.0.1"
 edition = "2021"
+rust-version = "1.99"
 description = "MailMerge Rust Crate: work in progress for building a mail merge tool to send emails."
 readme = "README.md"
 repository = "https://github.com/sixarm/mailmerge-rust-crate/"
